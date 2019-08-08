@@ -12,7 +12,7 @@ This page describes one such case study, an attempt to change the indexing behav
 Some idiosyncrasies of design and some non-standard idioms in the code style are highlighted, with the hope that early familiarity may save others some head scratching and hair pulling when getting started.
 In the longer term, collating frustrations such as these may perhaps serve as a focus for future refactoring efforts.
 
-### Case study — mucking around with DIALS indexing for small molecule data
+### Case study — mucking around with DIALS indexing for small unit cells
 On beamline I19 at Diamond Light Source, the screening program [screen19](https://github.com/xia2/screen19) performs indexing using `dials.index` at an early stage in a crude data reduction routine.
 If indexing fails at the first attempt, the default indexing parameters are altered to improve the chances of getting an indexing result.
 Up to six successive indexing attempts are made until a successful indexing solution is found:
